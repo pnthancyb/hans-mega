@@ -1,6 +1,6 @@
 {
   "name": "izlelan",
-  "version": "1.14.643",
+  "version": "1.14.644",
   "resources": [
     "stream",
     "subtitles"
@@ -15,7 +15,7 @@
       "id": "imu",
       "name": "Imu",
       "description": "Film • Dizi",
-      "version": "1.14.643",
+      "version": "1.14.644",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -28,7 +28,7 @@
       "id": "joyboy",
       "name": "JoyBoy",
       "description": "Film • Dizi",
-      "version": "1.14.643",
+      "version": "1.14.644",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -41,7 +41,7 @@
       "id": "enel",
       "name": "Enel",
       "description": "Film • Dizi",
-      "version": "1.14.643",
+      "version": "1.14.644",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -54,7 +54,7 @@
       "id": "crocodile",
       "name": "Crocodile",
       "description": "Dizi",
-      "version": "1.14.643",
+      "version": "1.14.644",
       "author": "izlelan",
       "supportedTypes": [
         "tv"
@@ -66,7 +66,7 @@
       "id": "xebec",
       "name": "Xebec",
       "description": "Film",
-      "version": "1.14.643",
+      "version": "1.14.644",
       "author": "izlelan",
       "supportedTypes": [
         "movie"
@@ -78,7 +78,7 @@
       "id": "shiki",
       "name": "Shiki",
       "description": "Film • Dizi",
-      "version": "1.14.643",
+      "version": "1.14.644",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -91,7 +91,7 @@
       "id": "garp",
       "name": "Garp",
       "description": "Film",
-      "version": "1.14.643",
+      "version": "1.14.644",
       "author": "izlelan",
       "supportedTypes": [
         "movie"
@@ -103,7 +103,7 @@
       "id": "ryuma",
       "name": "Ryuma",
       "description": "Film",
-      "version": "1.14.643",
+      "version": "1.14.644",
       "author": "izlelan",
       "supportedTypes": [
         "movie"
@@ -115,7 +115,7 @@
       "id": "turkdizi",
       "name": "TurkDizi",
       "description": "Test Aşamasında",
-      "version": "1.14.643",
+      "version": "1.14.644",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -129,7 +129,7 @@
       "id": "kalgara",
       "name": "Kalgara",
       "description": "Film • Dizi",
-      "version": "1.14.643",
+      "version": "1.14.644",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -142,7 +142,7 @@
       "id": "garling",
       "name": "Garling",
       "description": "Film • Dizi",
-      "version": "1.14.643",
+      "version": "1.14.644",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -155,7 +155,7 @@
       "id": "shanks",
       "name": "Shanks",
       "description": "Film • Dizi",
-      "version": "1.14.643",
+      "version": "1.14.644",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -168,7 +168,7 @@
       "id": "sengoku",
       "name": "Sengoku",
       "description": "Dizi",
-      "version": "1.14.643",
+      "version": "1.14.644",
       "author": "izlelan",
       "supportedTypes": [
         "tv"
@@ -180,7 +180,7 @@
       "id": "katakuri",
       "name": "Katakuri",
       "description": "Film • Dizi",
-      "version": "1.14.643",
+      "version": "1.14.644",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -193,7 +193,7 @@
       "id": "mihawk",
       "name": "Mihawk",
       "description": "Film • Dizi",
-      "version": "1.14.643",
+      "version": "1.14.644",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -206,7 +206,7 @@
       "id": "bogard",
       "name": "Bogard",
       "description": "Film • Dizi",
-      "version": "1.14.643",
+      "version": "1.14.644",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -219,7 +219,7 @@
       "id": "saul",
       "name": "Saul",
       "description": "Dizi",
-      "version": "1.14.643",
+      "version": "1.14.644",
       "author": "izlelan",
       "supportedTypes": [
         "tv"
@@ -231,7 +231,7 @@
       "id": "noland",
       "name": "Noland",
       "description": "Film • Dizi",
-      "version": "1.14.643",
+      "version": "1.14.644",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -244,7 +244,7 @@
       "id": "clover",
       "name": "Clover",
       "description": "Film • Dizi",
-      "version": "1.14.643",
+      "version": "1.14.644",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -257,7 +257,7 @@
       "id": "doflamingo",
       "name": "Doflamingo",
       "description": "Film • Dizi",
-      "version": "1.14.643",
+      "version": "1.14.644",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -270,7 +270,7 @@
       "id": "roger",
       "name": "Roger",
       "description": "Film • Dizi",
-      "version": "1.14.643",
+      "version": "1.14.644",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -283,7 +283,7 @@
       "id": "teach",
       "name": "Teach",
       "description": "Film • Dizi",
-      "version": "1.14.643",
+      "version": "1.14.644",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -296,7 +296,7 @@
       "id": "kuzan",
       "name": "Kuzan",
       "description": "Film",
-      "version": "1.14.643",
+      "version": "1.14.644",
       "author": "izlelan",
       "supportedTypes": [
         "movie"
@@ -308,7 +308,7 @@
       "id": "dragon",
       "name": "Dragon",
       "description": "Film • Dizi",
-      "version": "1.14.643",
+      "version": "1.14.644",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -321,7 +321,7 @@
       "id": "toki",
       "name": "Toki",
       "description": "Film • Dizi",
-      "version": "1.14.643",
+      "version": "1.14.644",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -334,7 +334,7 @@
       "id": "fujitora",
       "name": "Fujitora",
       "description": "Anime",
-      "version": "1.14.643",
+      "version": "1.14.644",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -347,7 +347,7 @@
       "id": "lili",
       "name": "Lili",
       "description": "Anime",
-      "version": "1.14.643",
+      "version": "1.14.644",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -360,7 +360,7 @@
       "id": "law",
       "name": "Law",
       "description": "Anime",
-      "version": "1.14.643",
+      "version": "1.14.644",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -373,7 +373,7 @@
       "id": "kuma",
       "name": "Kuma",
       "description": "Anime",
-      "version": "1.14.643",
+      "version": "1.14.644",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -386,7 +386,7 @@
       "id": "beckman",
       "name": "Beckman",
       "description": "Anime",
-      "version": "1.14.643",
+      "version": "1.14.644",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -399,7 +399,7 @@
       "id": "rayleigh",
       "name": "Rayleigh",
       "description": "Film • Dizi",
-      "version": "1.14.643",
+      "version": "1.14.644",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -412,7 +412,7 @@
       "id": "gorosei",
       "name": "Gorosei",
       "description": "Film • Dizi",
-      "version": "1.14.643",
+      "version": "1.14.644",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -425,7 +425,7 @@
       "id": "ace",
       "name": "Ace",
       "description": "Film • Dizi",
-      "version": "1.14.643",
+      "version": "1.14.644",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -438,7 +438,7 @@
       "id": "hiriluk",
       "name": "Hiriluk",
       "description": "Film • Dizi",
-      "version": "1.14.643",
+      "version": "1.14.644",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -451,7 +451,7 @@
       "id": "urouge",
       "name": "Urouge",
       "description": "Film • Dizi",
-      "version": "1.14.643",
+      "version": "1.14.644",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
@@ -464,7 +464,7 @@
       "id": "jinbe",
       "name": "Jinbe",
       "description": "Film • Dizi",
-      "version": "1.14.643",
+      "version": "1.14.644",
       "author": "izlelan",
       "supportedTypes": [
         "movie",

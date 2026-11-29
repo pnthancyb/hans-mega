@@ -1,7 +1,7 @@
 # izlelan.com kaynak eşlemesi
 
 - Kaynak manifest: https://izlelan.com/manifest.json
-- Kaynak sürüm: 1.14.643
+- Kaynak sürüm: 1.14.644
 - Aktif kaynak sayısı: 36
 - Nuvio manifestindeki provider adları: `han's 1` – `han's 36`
 
