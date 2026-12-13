@@ -1,12 +1,12 @@
 # izlelan.com kaynak eşlemesi
 
 - Kaynak manifest: https://izlelan.com/manifest.json
-- Kaynak sürüm: 1.14.648
-- Aktif kaynak sayısı: 37
-- Nuvio manifestindeki provider adları: `han's 1` – `han's 37`
+- Kaynak sürüm: 1.14.652
+- Aktif kaynak sayısı: 40
+- Nuvio manifestindeki provider adları: `han's 1` – `han's 40`
 
 Tüm sağlayıcı dosyaları izlelan.com üzerindeki güncel kaynaklardan çekilmiş, Han markalı ve önbellekli olarak yeniden yapılandırılmıştır.
-Tüm eklentiler 1'den 37'e kadar atlama olmaksızın ardışık (contiguous) olarak numaralandırılmıştır.
+Tüm eklentiler 1'den 40'e kadar atlama olmaksızın ardışık (contiguous) olarak numaralandırılmıştır.
 
 | Han numarası | Kaynak ID | Kaynak Adı | Kaynak dosyası |
 | ---: | --- | --- | --- |
@@ -36,16 +36,19 @@ Tüm eklentiler 1'den 37'e kadar atlama olmaksızın ardışık (contiguous) ola
 | 24 | `dragon` | `Dragon` | `providers/dragon.js` |
 | 25 | `kaido` | `Kaido` | `providers/kaido.js` |
 | 26 | `fujitora` | `Fujitora` | `providers/fujitora.js` |
-| 27 | `lucci` | `Lucci` | `providers/lucci.js` |
-| 28 | `lili` | `Lili` | `providers/lili.js` |
-| 29 | `law` | `Law` | `providers/law.js` |
-| 30 | `kuma` | `Kuma` | `providers/kuma.js` |
-| 31 | `beckman` | `Beckman` | `providers/beckman.js` |
-| 32 | `rayleigh` | `Rayleigh` | `providers/rayleigh.js` |
-| 33 | `gorosei` | `Gorosei` | `providers/gorosei.js` |
-| 34 | `ace` | `Ace` | `providers/ace.js` |
-| 35 | `marco` | `Marco` | `providers/marco.js` |
-| 36 | `urouge` | `Urouge` | `providers/urouge.js` |
-| 37 | `jinbe` | `Jinbe` | `providers/jinbe.js` |
+| 27 | `vivi` | `Vivi` | `providers/vivi.js` |
+| 28 | `lucci` | `Lucci` | `providers/lucci.js` |
+| 29 | `lili` | `Lili` | `providers/lili.js` |
+| 30 | `law` | `Law` | `providers/law.js` |
+| 31 | `kuma` | `Kuma` | `providers/kuma.js` |
+| 32 | `beckman` | `Beckman` | `providers/beckman.js` |
+| 33 | `rayleigh` | `Rayleigh` | `providers/rayleigh.js` |
+| 34 | `gorosei` | `Gorosei` | `providers/gorosei.js` |
+| 35 | `koby` | `Koby` | `providers/koby.js` |
+| 36 | `hancock` | `Hancock` | `providers/hancock.js` |
+| 37 | `ace` | `Ace` | `providers/ace.js` |
+| 38 | `marco` | `Marco` | `providers/marco.js` |
+| 39 | `urouge` | `Urouge` | `providers/urouge.js` |
+| 40 | `jinbe` | `Jinbe` | `providers/jinbe.js` |
 
 Bu dosya `sync-izlealan.mjs` ve GitHub Actions tarafından otomatik güncellenir.
