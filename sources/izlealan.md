@@ -1,12 +1,12 @@
 # izlelan.com kaynak eşlemesi
 
 - Kaynak manifest: https://izlelan.com/manifest.json
-- Kaynak sürüm: 1.14.659
-- Aktif kaynak sayısı: 39
-- Nuvio manifestindeki provider adları: `han's 1` – `han's 39`
+- Kaynak sürüm: 1.14.661
+- Aktif kaynak sayısı: 40
+- Nuvio manifestindeki provider adları: `han's 1` – `han's 40`
 
 Tüm sağlayıcı dosyaları izlelan.com üzerindeki güncel kaynaklardan çekilmiş, Han markalı ve önbellekli olarak yeniden yapılandırılmıştır.
-Tüm eklentiler 1'den 39'e kadar atlama olmaksızın ardışık (contiguous) olarak numaralandırılmıştır.
+Tüm eklentiler 1'den 40'e kadar atlama olmaksızın ardışık (contiguous) olarak numaralandırılmıştır.
 
 | Han numarası | Kaynak ID | Kaynak Adı | Kaynak dosyası |
 | ---: | --- | --- | --- |
@@ -49,5 +49,6 @@ Tüm eklentiler 1'den 39'e kadar atlama olmaksızın ardışık (contiguous) ola
 | 37 | `marco` | `Marco` | `providers/marco.js` |
 | 38 | `urouge` | `Urouge` | `providers/urouge.js` |
 | 39 | `jinbe` | `Jinbe` | `providers/jinbe.js` |
+| 40 | `loki` | `Loki` | `providers/loki.js` |
 
 Bu dosya `sync-izlealan.mjs` ve GitHub Actions tarafından otomatik güncellenir.
