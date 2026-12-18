@@ -1,12 +1,12 @@
 # izlelan.com kaynak eşlemesi
 
 - Kaynak manifest: https://izlelan.com/manifest.json
-- Kaynak sürüm: 1.14.661
-- Aktif kaynak sayısı: 40
-- Nuvio manifestindeki provider adları: `han's 1` – `han's 40`
+- Kaynak sürüm: 1.14.664
+- Aktif kaynak sayısı: 42
+- Nuvio manifestindeki provider adları: `han's 1` – `han's 42`
 
 Tüm sağlayıcı dosyaları izlelan.com üzerindeki güncel kaynaklardan çekilmiş, Han markalı ve önbellekli olarak yeniden yapılandırılmıştır.
-Tüm eklentiler 1'den 40'e kadar atlama olmaksızın ardışık (contiguous) olarak numaralandırılmıştır.
+Tüm eklentiler 1'den 42'e kadar atlama olmaksızın ardışık (contiguous) olarak numaralandırılmıştır.
 
 | Han numarası | Kaynak ID | Kaynak Adı | Kaynak dosyası |
 | ---: | --- | --- | --- |
@@ -21,34 +21,36 @@ Tüm eklentiler 1'den 40'e kadar atlama olmaksızın ardışık (contiguous) ola
 | 9 | `turkdizi` | `TurkDizi` | `providers/turkdizi.js` |
 | 10 | `kalgara` | `Kalgara` | `providers/kalgara.js` |
 | 11 | `shanks` | `Shanks` | `providers/shanks.js` |
-| 12 | `sengoku` | `Sengoku` | `providers/sengoku.js` |
-| 13 | `katakuri` | `Katakuri` | `providers/katakuri.js` |
-| 14 | `mihawk` | `Mihawk` | `providers/mihawk.js` |
-| 15 | `bogard` | `Bogard` | `providers/bogard.js` |
-| 16 | `saul` | `Saul` | `providers/saul.js` |
-| 17 | `noland` | `Noland` | `providers/noland.js` |
-| 18 | `clover` | `Clover` | `providers/clover.js` |
-| 19 | `doflamingo` | `Doflamingo` | `providers/doflamingo.js` |
-| 20 | `roger` | `Roger` | `providers/roger.js` |
-| 21 | `teach` | `Teach` | `providers/teach.js` |
-| 22 | `kuzan` | `Kuzan` | `providers/kuzan.js` |
-| 23 | `dragon` | `Dragon` | `providers/dragon.js` |
-| 24 | `kaido` | `Kaido` | `providers/kaido.js` |
-| 25 | `fujitora` | `Fujitora` | `providers/fujitora.js` |
-| 26 | `vivi` | `Vivi` | `providers/vivi.js` |
-| 27 | `lucci` | `Lucci` | `providers/lucci.js` |
-| 28 | `lili` | `Lili` | `providers/lili.js` |
-| 29 | `law` | `Law` | `providers/law.js` |
-| 30 | `kuma` | `Kuma` | `providers/kuma.js` |
-| 31 | `beckman` | `Beckman` | `providers/beckman.js` |
-| 32 | `rayleigh` | `Rayleigh` | `providers/rayleigh.js` |
-| 33 | `gorosei` | `Gorosei` | `providers/gorosei.js` |
-| 34 | `koby` | `Koby` | `providers/koby.js` |
-| 35 | `hancock` | `Hancock` | `providers/hancock.js` |
-| 36 | `ace` | `Ace` | `providers/ace.js` |
-| 37 | `marco` | `Marco` | `providers/marco.js` |
-| 38 | `urouge` | `Urouge` | `providers/urouge.js` |
-| 39 | `jinbe` | `Jinbe` | `providers/jinbe.js` |
-| 40 | `loki` | `Loki` | `providers/loki.js` |
+| 12 | `bonclay` | `BonClay` | `providers/bonclay.js` |
+| 13 | `pedro` | `Pedro` | `providers/pedro.js` |
+| 14 | `sengoku` | `Sengoku` | `providers/sengoku.js` |
+| 15 | `katakuri` | `Katakuri` | `providers/katakuri.js` |
+| 16 | `mihawk` | `Mihawk` | `providers/mihawk.js` |
+| 17 | `bogard` | `Bogard` | `providers/bogard.js` |
+| 18 | `saul` | `Saul` | `providers/saul.js` |
+| 19 | `noland` | `Noland` | `providers/noland.js` |
+| 20 | `clover` | `Clover` | `providers/clover.js` |
+| 21 | `doflamingo` | `Doflamingo` | `providers/doflamingo.js` |
+| 22 | `roger` | `Roger` | `providers/roger.js` |
+| 23 | `teach` | `Teach` | `providers/teach.js` |
+| 24 | `kuzan` | `Kuzan` | `providers/kuzan.js` |
+| 25 | `dragon` | `Dragon` | `providers/dragon.js` |
+| 26 | `kaido` | `Kaido` | `providers/kaido.js` |
+| 27 | `fujitora` | `Fujitora` | `providers/fujitora.js` |
+| 28 | `vivi` | `Vivi` | `providers/vivi.js` |
+| 29 | `lucci` | `Lucci` | `providers/lucci.js` |
+| 30 | `lili` | `Lili` | `providers/lili.js` |
+| 31 | `law` | `Law` | `providers/law.js` |
+| 32 | `kuma` | `Kuma` | `providers/kuma.js` |
+| 33 | `beckman` | `Beckman` | `providers/beckman.js` |
+| 34 | `rayleigh` | `Rayleigh` | `providers/rayleigh.js` |
+| 35 | `gorosei` | `Gorosei` | `providers/gorosei.js` |
+| 36 | `koby` | `Koby` | `providers/koby.js` |
+| 37 | `hancock` | `Hancock` | `providers/hancock.js` |
+| 38 | `ace` | `Ace` | `providers/ace.js` |
+| 39 | `marco` | `Marco` | `providers/marco.js` |
+| 40 | `urouge` | `Urouge` | `providers/urouge.js` |
+| 41 | `jinbe` | `Jinbe` | `providers/jinbe.js` |
+| 42 | `loki` | `Loki` | `providers/loki.js` |
 
 Bu dosya `sync-izlealan.mjs` ve GitHub Actions tarafından otomatik güncellenir.
