@@ -1,329 +1,350 @@
 {
   "sourceManifestUrl": "https://izlelan.com/manifest.json",
   "sourceDomainsUrl": "https://izlelan.com/domains.json",
-  "sourceManifestVersion": "1.14.668",
-  "totalProviders": 46,
+  "sourceManifestVersion": "1.14.669",
+  "totalProviders": 49,
   "providers": {
     "imu": {
       "number": 1,
       "name": "Imu",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/imu.js"
     },
     "joyboy": {
       "number": 2,
       "name": "JoyBoy",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/joyboy.js"
     },
     "enel": {
       "number": 3,
       "name": "Enel",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/enel.js"
     },
     "crocodile": {
       "number": 4,
       "name": "Crocodile",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/crocodile.js"
     },
     "xebec": {
       "number": 5,
       "name": "Xebec",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/xebec.js"
     },
     "shiki": {
       "number": 6,
       "name": "Shiki",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/shiki.js"
     },
     "garp": {
       "number": 7,
       "name": "Garp",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/garp.js"
     },
     "ryuma": {
       "number": 8,
       "name": "Ryuma",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/ryuma.js"
     },
     "turkdizi": {
       "number": 9,
       "name": "TurkDizi",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/turkdizi.js"
     },
     "kalgara": {
       "number": 10,
       "name": "Kalgara",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/kalgara.js"
     },
     "shanks": {
       "number": 11,
       "name": "Shanks",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/shanks.js"
     },
     "bonclay": {
       "number": 12,
       "name": "BonClay",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/bonclay.js"
     },
     "pedro": {
       "number": 13,
       "name": "Pedro",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/pedro.js"
     },
     "sengoku": {
       "number": 14,
       "name": "Sengoku",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/sengoku.js"
     },
     "katakuri": {
       "number": 15,
       "name": "Katakuri",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/katakuri.js"
     },
     "mihawk": {
       "number": 16,
       "name": "Mihawk",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/mihawk.js"
     },
     "bogard": {
       "number": 17,
       "name": "Bogard",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/bogard.js"
     },
     "shakky": {
       "number": 18,
       "name": "Shakky",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/shakky.js"
     },
-    "saul": {
+    "zephyr": {
       "number": 19,
+      "name": "Zephyr",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
+      "sourceFilename": "providers/zephyr.js"
+    },
+    "vista": {
+      "number": 20,
+      "name": "Vista",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
+      "sourceFilename": "providers/vista.js"
+    },
+    "hawkins": {
+      "number": 21,
+      "name": "Hawkins",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
+      "sourceFilename": "providers/hawkins.js"
+    },
+    "saul": {
+      "number": 22,
       "name": "Saul",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/saul.js"
     },
     "noland": {
-      "number": 20,
+      "number": 23,
       "name": "Noland",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/noland.js"
     },
     "clover": {
-      "number": 21,
+      "number": 24,
       "name": "Clover",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/clover.js"
     },
     "doflamingo": {
-      "number": 22,
+      "number": 25,
       "name": "Doflamingo",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/doflamingo.js"
     },
     "roger": {
-      "number": 23,
+      "number": 26,
       "name": "Roger",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/roger.js"
     },
     "teach": {
-      "number": 24,
+      "number": 27,
       "name": "Teach",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/teach.js"
     },
     "kuzan": {
-      "number": 25,
+      "number": 28,
       "name": "Kuzan",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/kuzan.js"
     },
     "dragon": {
-      "number": 26,
+      "number": 29,
       "name": "Dragon",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/dragon.js"
     },
     "kaido": {
-      "number": 27,
+      "number": 30,
       "name": "Kaido",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/kaido.js"
     },
     "fujitora": {
-      "number": 28,
+      "number": 31,
       "name": "Fujitora",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/fujitora.js"
     },
     "vivi": {
-      "number": 29,
+      "number": 32,
       "name": "Vivi",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/vivi.js"
     },
     "lucci": {
-      "number": 30,
+      "number": 33,
       "name": "Lucci",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/lucci.js"
     },
     "lili": {
-      "number": 31,
+      "number": 34,
       "name": "Lili",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/lili.js"
     },
     "law": {
-      "number": 32,
+      "number": 35,
       "name": "Law",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/law.js"
     },
     "kuma": {
-      "number": 33,
+      "number": 36,
       "name": "Kuma",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/kuma.js"
     },
     "beckman": {
-      "number": 34,
+      "number": 37,
       "name": "Beckman",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/beckman.js"
     },
     "magellan": {
-      "number": 35,
+      "number": 38,
       "name": "Magellan",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/magellan.js"
     },
     "shiryu": {
-      "number": 36,
+      "number": 39,
       "name": "Shiryu",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/shiryu.js"
     },
     "rayleigh": {
-      "number": 37,
+      "number": 40,
       "name": "Rayleigh",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/rayleigh.js"
     },
     "gorosei": {
-      "number": 38,
+      "number": 41,
       "name": "Gorosei",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/gorosei.js"
     },
     "koby": {
-      "number": 39,
+      "number": 42,
       "name": "Koby",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/koby.js"
     },
     "hancock": {
-      "number": 40,
+      "number": 43,
       "name": "Hancock",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/hancock.js"
     },
     "ace": {
-      "number": 41,
+      "number": 44,
       "name": "Ace",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/ace.js"
     },
     "marco": {
-      "number": 42,
+      "number": 45,
       "name": "Marco",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/marco.js"
     },
     "urouge": {
-      "number": 43,
+      "number": 46,
       "name": "Urouge",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/urouge.js"
     },
     "loki": {
-      "number": 44,
+      "number": 47,
       "name": "Loki",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/loki.js"
     },
     "perona": {
-      "number": 45,
+      "number": 48,
       "name": "Perona",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/perona.js"
     },
     "newgate": {
-      "number": 46,
+      "number": 49,
       "name": "Newgate",
-      "firstSeenVersion": "1.14.668",
-      "lastSeenVersion": "1.14.668",
+      "firstSeenVersion": "1.14.669",
+      "lastSeenVersion": "1.14.669",
       "sourceFilename": "providers/newgate.js"
     }
   }
