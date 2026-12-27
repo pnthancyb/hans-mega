@@ -1,6 +1,6 @@
 {
   "name": "izlelan",
-  "version": "1.14.675",
+  "version": "1.14.677",
   "description": "destek: buymeacoffee.com/ayruki",
   "resources": [
     "stream",
@@ -16,643 +16,643 @@
       "id": "imu",
       "name": "Imu",
       "description": "Film • Dizi",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/imu.js",
+      "filename": "providers/r/1.14.677/imu.js",
       "enabled": true
     },
     {
       "id": "joyboy",
       "name": "JoyBoy",
       "description": "Film • Dizi",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/joyboy.js",
+      "filename": "providers/r/1.14.677/joyboy.js",
       "enabled": true
     },
     {
       "id": "enel",
       "name": "Enel",
       "description": "Film • Dizi",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/enel.js",
+      "filename": "providers/r/1.14.677/enel.js",
       "enabled": true
     },
     {
       "id": "crocodile",
       "name": "Crocodile",
       "description": "Dizi",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "tv"
       ],
-      "filename": "providers/crocodile.js",
+      "filename": "providers/r/1.14.677/crocodile.js",
       "enabled": true
     },
     {
       "id": "xebec",
       "name": "Xebec",
       "description": "Film",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie"
       ],
-      "filename": "providers/xebec.js",
+      "filename": "providers/r/1.14.677/xebec.js",
       "enabled": true
     },
     {
       "id": "shiki",
       "name": "Shiki",
       "description": "Film • Dizi",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/shiki.js",
+      "filename": "providers/r/1.14.677/shiki.js",
       "enabled": true
     },
     {
       "id": "garp",
       "name": "Garp",
       "description": "Film",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie"
       ],
-      "filename": "providers/garp.js",
+      "filename": "providers/r/1.14.677/garp.js",
       "enabled": true
     },
     {
       "id": "ryuma",
       "name": "Ryuma",
       "description": "Film",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie"
       ],
-      "filename": "providers/ryuma.js",
+      "filename": "providers/r/1.14.677/ryuma.js",
       "enabled": true
     },
     {
       "id": "turkdizi",
       "name": "TurkDizi",
       "description": "Test Aşamasında",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "series",
         "tv"
       ],
-      "filename": "providers/turkdizi.js",
+      "filename": "providers/r/1.14.677/turkdizi.js",
       "enabled": true
     },
     {
       "id": "kalgara",
       "name": "Kalgara",
       "description": "Film • Dizi",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/kalgara.js",
+      "filename": "providers/r/1.14.677/kalgara.js",
       "enabled": true
     },
     {
       "id": "shanks",
       "name": "Shanks",
       "description": "Film • Dizi",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/shanks.js",
+      "filename": "providers/r/1.14.677/shanks.js",
       "enabled": true
     },
     {
       "id": "bonclay",
       "name": "BonClay",
       "description": "Film • Dizi",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/bonclay.js",
+      "filename": "providers/r/1.14.677/bonclay.js",
       "enabled": true
     },
     {
       "id": "pedro",
       "name": "Pedro",
       "description": "Film • Dizi",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/pedro.js",
+      "filename": "providers/r/1.14.677/pedro.js",
       "enabled": true
     },
     {
       "id": "buggy",
       "name": "Buggy",
       "description": "Film • Dizi",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/buggy.js",
+      "filename": "providers/r/1.14.677/buggy.js",
       "enabled": true
     },
     {
       "id": "sengoku",
       "name": "Sengoku",
       "description": "Dizi",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "tv"
       ],
-      "filename": "providers/sengoku.js",
+      "filename": "providers/r/1.14.677/sengoku.js",
       "enabled": true
     },
     {
       "id": "katakuri",
       "name": "Katakuri",
       "description": "Film • Dizi",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/katakuri.js",
+      "filename": "providers/r/1.14.677/katakuri.js",
       "enabled": true
     },
     {
       "id": "mihawk",
       "name": "Mihawk",
       "description": "Film • Dizi",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/mihawk.js",
+      "filename": "providers/r/1.14.677/mihawk.js",
       "enabled": true
     },
     {
       "id": "bogard",
       "name": "Bogard",
       "description": "Film • Dizi",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/bogard.js",
+      "filename": "providers/r/1.14.677/bogard.js",
       "enabled": true
     },
     {
       "id": "shakky",
       "name": "Shakky",
       "description": "Film • Dizi",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/shakky.js",
+      "filename": "providers/r/1.14.677/shakky.js",
       "enabled": true
     },
     {
       "id": "zephyr",
       "name": "Zephyr",
       "description": "Film • Dizi",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/zephyr.js",
+      "filename": "providers/r/1.14.677/zephyr.js",
       "enabled": true
     },
     {
       "id": "vista",
       "name": "Vista",
       "description": "Film • Dizi",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/vista.js",
+      "filename": "providers/r/1.14.677/vista.js",
       "enabled": true
     },
     {
       "id": "hawkins",
       "name": "Hawkins",
       "description": "Film",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie"
       ],
-      "filename": "providers/hawkins.js",
+      "filename": "providers/r/1.14.677/hawkins.js",
       "enabled": true
     },
     {
       "id": "saul",
       "name": "Saul",
       "description": "Dizi",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "tv"
       ],
-      "filename": "providers/saul.js",
+      "filename": "providers/r/1.14.677/saul.js",
       "enabled": true
     },
     {
       "id": "noland",
       "name": "Noland",
       "description": "Film • Dizi",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/noland.js",
+      "filename": "providers/r/1.14.677/noland.js",
       "enabled": true
     },
     {
       "id": "clover",
       "name": "Clover",
       "description": "Film • Dizi",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/clover.js",
+      "filename": "providers/r/1.14.677/clover.js",
       "enabled": true
     },
     {
       "id": "doflamingo",
       "name": "Doflamingo",
       "description": "Film • Dizi",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/doflamingo.js",
+      "filename": "providers/r/1.14.677/doflamingo.js",
       "enabled": true
     },
     {
       "id": "roger",
       "name": "Roger",
       "description": "Film • Dizi",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/roger.js",
+      "filename": "providers/r/1.14.677/roger.js",
       "enabled": true
     },
     {
       "id": "teach",
       "name": "Teach",
       "description": "Film • Dizi",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/teach.js",
+      "filename": "providers/r/1.14.677/teach.js",
       "enabled": true
     },
     {
       "id": "kuzan",
       "name": "Kuzan",
       "description": "Film",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie"
       ],
-      "filename": "providers/kuzan.js",
+      "filename": "providers/r/1.14.677/kuzan.js",
       "enabled": true
     },
     {
       "id": "dragon",
       "name": "Dragon",
       "description": "Film • Dizi",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/dragon.js",
+      "filename": "providers/r/1.14.677/dragon.js",
       "enabled": true
     },
     {
       "id": "kaido",
       "name": "Kaido",
       "description": "Anime",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/kaido.js",
+      "filename": "providers/r/1.14.677/kaido.js",
       "enabled": true
     },
     {
       "id": "fujitora",
       "name": "Fujitora",
       "description": "Anime",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/fujitora.js",
+      "filename": "providers/r/1.14.677/fujitora.js",
       "enabled": true
     },
     {
       "id": "vivi",
       "name": "Vivi",
       "description": "Anime",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/vivi.js",
+      "filename": "providers/r/1.14.677/vivi.js",
       "enabled": true
     },
     {
       "id": "lucci",
       "name": "Lucci",
       "description": "Anime",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/lucci.js",
+      "filename": "providers/r/1.14.677/lucci.js",
       "enabled": true
     },
     {
       "id": "lili",
       "name": "Lili",
       "description": "Anime",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/lili.js",
+      "filename": "providers/r/1.14.677/lili.js",
       "enabled": true
     },
     {
       "id": "law",
       "name": "Law",
       "description": "Anime",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/law.js",
+      "filename": "providers/r/1.14.677/law.js",
       "enabled": true
     },
     {
       "id": "kuma",
       "name": "Kuma",
       "description": "Anime",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/kuma.js",
+      "filename": "providers/r/1.14.677/kuma.js",
       "enabled": true
     },
     {
       "id": "beckman",
       "name": "Beckman",
       "description": "Anime",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/beckman.js",
+      "filename": "providers/r/1.14.677/beckman.js",
       "enabled": true
     },
     {
       "id": "magellan",
       "name": "Magellan",
       "description": "Anime",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/magellan.js",
+      "filename": "providers/r/1.14.677/magellan.js",
       "enabled": true
     },
     {
       "id": "shiryu",
       "name": "Shiryu",
       "description": "Anime",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/shiryu.js",
+      "filename": "providers/r/1.14.677/shiryu.js",
       "enabled": true
     },
     {
       "id": "rayleigh",
       "name": "Rayleigh",
       "description": "Film • Dizi",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/rayleigh.js",
+      "filename": "providers/r/1.14.677/rayleigh.js",
       "enabled": true
     },
     {
       "id": "gorosei",
       "name": "Gorosei",
       "description": "Film • Dizi",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/gorosei.js",
+      "filename": "providers/r/1.14.677/gorosei.js",
       "enabled": true
     },
     {
       "id": "koby",
       "name": "Koby",
       "description": "Film • Dizi",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/koby.js",
+      "filename": "providers/r/1.14.677/koby.js",
       "enabled": true
     },
     {
       "id": "hancock",
       "name": "Hancock",
       "description": "Film • Dizi",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/hancock.js",
+      "filename": "providers/r/1.14.677/hancock.js",
       "enabled": true
     },
     {
       "id": "ace",
       "name": "Ace",
       "description": "Film • Dizi",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/ace.js",
+      "filename": "providers/r/1.14.677/ace.js",
       "enabled": true
     },
     {
       "id": "marco",
       "name": "Marco",
       "description": "Film • Dizi",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/marco.js",
+      "filename": "providers/r/1.14.677/marco.js",
       "enabled": true
     },
     {
       "id": "urouge",
       "name": "Urouge",
       "description": "Film • Dizi",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/urouge.js",
+      "filename": "providers/r/1.14.677/urouge.js",
       "enabled": true
     },
     {
       "id": "loki",
       "name": "Loki",
       "description": "Film • Dizi",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/loki.js",
+      "filename": "providers/r/1.14.677/loki.js",
       "enabled": true
     },
     {
       "id": "perona",
       "name": "Perona",
       "description": "Film • Dizi",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/perona.js",
+      "filename": "providers/r/1.14.677/perona.js",
       "enabled": true
     },
     {
       "id": "newgate",
       "name": "Newgate",
       "description": "Film • Dizi",
-      "version": "1.14.675",
+      "version": "1.14.677",
       "author": "izlelan",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "providers/newgate.js",
+      "filename": "providers/r/1.14.677/newgate.js",
       "enabled": true
     }
   ]
